@@ -91,7 +91,7 @@
     "typescript": "6.0.3",
     "vite": "8.3.8",
     "vitest": "4.1.12",
-    "vue": "3.5.45",
+    "vue": "3.5.46",
     "vue-router": "5.5.1"
   },
   "peerDependenciesMeta": {
