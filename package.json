@@ -80,8 +80,8 @@
   },
   "peerDependencies": {
     "@antfu/eslint-config": "9.5.1",
-    "@grafana/faro-web-sdk": "2.14.0",
-    "@grafana/faro-web-tracing": "2.14.0",
+    "@grafana/faro-web-sdk": "2.15.0",
+    "@grafana/faro-web-tracing": "2.15.0",
     "@playwright/test": "1.65.1",
     "@vitejs/plugin-vue": "6.0.11",
     "dependency-cruiser": "17.4.3",
