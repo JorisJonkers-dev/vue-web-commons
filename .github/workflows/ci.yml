@@ -30,7 +30,7 @@ jobs:
 
   node:
     name: Node CI
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/node-ci.yml@03112a3764e49ff73ceaf13ae542ed1dbb6bc14d # v0.51.1
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/node-ci.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
     with:
       require-package-proxy: true
       node-version: '22'
