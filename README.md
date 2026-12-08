@@ -15,7 +15,7 @@ the application that imports it.
 ## Local Use
 
 ```bash
-npm ci
+pnpm install --frozen-lockfile
 npm run format:check
 npm run typecheck
 npm run lint

@@ -51,13 +51,14 @@ jobs:
         with:
           token: ${{ secrets.PACKAGES_PROXY_TOKEN }}
           require-package-proxy: true
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: '${{ env.NODE_VERSION }}'
           registry-url: 'https://npm.pkg.github.com'
           scope: '@jorisjonkers-dev'
-          cache: npm
-      - run: npm ci
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
       - name: Set package version from release tag
         run: 'npm version "${RELEASE_TAG#v}" --no-git-tag-version --allow-same-version'
         env:
@@ -93,13 +94,14 @@ jobs:
         with:
           token: ${{ secrets.PACKAGES_PROXY_TOKEN }}
           require-package-proxy: true
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: '${{ env.NODE_VERSION }}'
           registry-url: 'https://npm.pkg.github.com'
           scope: '@jorisjonkers-dev'
-          cache: npm
-      - run: npm ci
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
       - name: Set package version from release tag
         run: 'npm version "${RELEASE_TAG#principal-v}" --no-git-tag-version --allow-same-version -w @jorisjonkers-dev/principal'
         env:

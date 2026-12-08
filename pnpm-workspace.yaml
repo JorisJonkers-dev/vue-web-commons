@@ -1,0 +1,17 @@
+# A week's release age (renovate-config: Release Age And Vulnerability Fixes). Renovate reads it, and
+# adds a vulnerability fix to minimumReleaseAgeExclude so the fix installs at once.
+minimumReleaseAge: 10080
+# Drop a minimumReleaseAgeExclude entry once its version is old enough, so the exclusions Renovate
+# adds for vulnerability fixes do not pile up.
+minimumReleaseAgeExcludePrune: true
+# Refuse a release whose publishing trust evidence is weaker than an earlier release's.
+trustPolicy: no-downgrade
+# Old releases published before their packages added provenance; locked here on purpose.
+trustPolicyExclude:
+  - ua-parser-js@1.0.41
+  - undici-types@6.21.0
+# Run package scripts through pnpm's cross-platform shell.
+shellEmulator: true
+
+packages:
+  - packages/principal

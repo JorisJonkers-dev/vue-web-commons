@@ -1,6 +1,9 @@
 # Machine-generated — not hand-formatted (release-please owns CHANGELOG)
 CHANGELOG.md
 
+# Written by pnpm.
+pnpm-lock.yaml
+
 # Vendored CI actions tree checked out by the shared workflows in CI; not this repo's code.
 .github-workflows
 

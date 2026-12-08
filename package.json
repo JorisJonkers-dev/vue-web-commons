@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.9.2",
   "private": false,
-  "packageManager": "npm@10.9.11",
+  "packageManager": "pnpm@12.18.0",
   "workspaces": [
     "packages/principal"
   ],

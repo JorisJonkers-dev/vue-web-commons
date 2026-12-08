@@ -34,8 +34,8 @@ jobs:
     with:
       require-package-proxy: true
       node-version: '22'
-      package-manager: npm
-      install-command: npm ci
+      package-manager: pnpm
+      install-command: pnpm install --frozen-lockfile
       lint-command: npm run lint && npm run format:check
       typecheck-command: npm run typecheck
       test-command: npm test
