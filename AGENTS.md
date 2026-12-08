@@ -7,7 +7,7 @@ The agent contract is [CLAUDE.md](CLAUDE.md); the [estate contract](https://gith
 ## Build and test
 
 ```sh
-npm ci
+pnpm install --frozen-lockfile
 npm run format:check
 npm run typecheck
 npm run lint
