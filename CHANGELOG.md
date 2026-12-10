@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.9.3](https://github.com/JorisJonkers-dev/vue-web-commons/compare/v0.9.2...v0.9.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.16.0 ([#77](https://github.com/JorisJonkers-dev/vue-web-commons/issues/77)) ([3627a26](https://github.com/JorisJonkers-dev/vue-web-commons/commit/3627a26df5722126d2c39ce64b762c19f3b2b7c2))
+* **deps:** update dependency jose to v6.2.16 ([#60](https://github.com/JorisJonkers-dev/vue-web-commons/issues/60)) ([ca6b149](https://github.com/JorisJonkers-dev/vue-web-commons/commit/ca6b1495051653715931e1dd87015e23e3995bfa))
+* **deps:** update dependency jose to v6.2.18 ([#68](https://github.com/JorisJonkers-dev/vue-web-commons/issues/68)) ([14590e7](https://github.com/JorisJonkers-dev/vue-web-commons/commit/14590e7c3db20f3a29ccabaf5f0f5a573f7e2e4a))
+* **deps:** update minor and patch dependencies ([#63](https://github.com/JorisJonkers-dev/vue-web-commons/issues/63)) ([6009fa7](https://github.com/JorisJonkers-dev/vue-web-commons/commit/6009fa72be915a089c28e3cbd4d970be341783d9))
+* **deps:** update minor and patch dependencies ([#76](https://github.com/JorisJonkers-dev/vue-web-commons/issues/76)) ([4e97b76](https://github.com/JorisJonkers-dev/vue-web-commons/commit/4e97b7645c63b2096594212e56485f0bd13816d3))
+* **deps:** update minor and patch dependencies ([#78](https://github.com/JorisJonkers-dev/vue-web-commons/issues/78)) ([8717d65](https://github.com/JorisJonkers-dev/vue-web-commons/commit/8717d650ae6d07930c6641d99fd43adb9f8b462e))
+* **deps:** update minor and patch dependencies ([#82](https://github.com/JorisJonkers-dev/vue-web-commons/issues/82)) ([4967a81](https://github.com/JorisJonkers-dev/vue-web-commons/commit/4967a81320f271e51327fdf4c778c996697df6f8))
+* **deps:** update minor and patch dependencies to v2.15.0 ([#73](https://github.com/JorisJonkers-dev/vue-web-commons/issues/73)) ([7c1106e](https://github.com/JorisJonkers-dev/vue-web-commons/commit/7c1106e43713626e017e51d26fe9ffdd07ce2765))
+
 ## [0.9.2](https://github.com/JorisJonkers-dev/vue-web-commons/compare/v0.9.1...v0.9.2) (2026-11-13)
 
 
