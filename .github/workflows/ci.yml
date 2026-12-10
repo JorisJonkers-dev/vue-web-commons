@@ -32,7 +32,6 @@ jobs:
     name: Node CI
     uses: JorisJonkers-dev/github-workflows/.github/workflows/node-ci.yml@v1
     with:
-      require-package-proxy: true
       node-version: '22'
       package-manager: pnpm
       install-command: pnpm install --frozen-lockfile
@@ -42,7 +41,6 @@ jobs:
       build-command: npm run package:check && npm run fixture:check
     secrets:
       packages-token: ${{ secrets.GITHUB_TOKEN }}
-      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
 
   pipeline-complete:
     name: Pipeline Complete
