@@ -25,7 +25,7 @@
     "test": "vitest run --coverage"
   },
   "dependencies": {
-    "jose": "6.2.19"
+    "jose": "6.3.0"
   },
   "devDependencies": {
     "@types/node": "22.20.7"
