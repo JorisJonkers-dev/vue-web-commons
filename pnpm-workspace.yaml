@@ -16,5 +16,5 @@ shellEmulator: true
 packages:
   - packages/principal
 minimumReleaseAgeExclude:
-  # Renovate security update: glob@14.0.6
-  - glob@14.0.6
+  # Renovate security update: glob@14.0.6 || 15.0.14
+  - glob@14.0.6 || 15.0.14
